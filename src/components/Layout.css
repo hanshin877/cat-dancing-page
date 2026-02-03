@@ -1,0 +1,61 @@
+.layout {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.layout-header {
+  padding: 24px 0 8px;
+  text-align: center;
+}
+
+.layout-title {
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-shadow: 0 0 20px rgba(255, 180, 100, 0.4);
+  color: #ffe0b2;
+}
+
+.layout-title .paw {
+  display: inline-block;
+  animation: pawBounce 1s ease-in-out infinite alternate;
+}
+
+.layout-title .paw:last-child {
+  animation-delay: 0.3s;
+}
+
+@keyframes pawBounce {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(-4px); }
+}
+
+.layout-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+/* ─── 모바일 반응형 ─── */
+@media (max-width: 600px) {
+  .layout {
+    height: auto;
+    min-height: 100vh;
+  }
+  .layout-header {
+    padding: 16px 0 4px;
+  }
+  .layout-title {
+    font-size: 1.4rem;
+    letter-spacing: 1px;
+  }
+  .layout-main {
+    gap: 12px;
+  }
+}
